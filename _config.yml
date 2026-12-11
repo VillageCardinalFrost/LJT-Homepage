@@ -4,8 +4,8 @@ title: "Junteng Liu"
 title_separator: "-"
 name: &name "Junteng Liu"
 description: &description "Junteng Liu is a first-year PhD candidate at HKUST NLP Group. His research focuses on natural language processing and machine learning, with interests in LLM reasoning and reinforcement learning, hallucination in vision-language models, and LLM truthfulness and interpretability."
-url: https://villagecardinalfrost.github.io/LJT-Homepage
-baseurl: ""
+url: https://villagecardinalfrost.github.io
+baseurl: /LJT-Homepage
 repository: "VillageCardinalFrost/LJT-Homepage"
 
 author:
