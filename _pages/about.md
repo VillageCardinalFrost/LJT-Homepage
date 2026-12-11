@@ -28,7 +28,7 @@ My research interests include:
 
 ## Publications
 
-A full list of my publications is available on the [Publications]({{ site.baseurl }}/publications/) page.
+A full list of my publications is available on the [Publications]({{ site.url }}{{ site.baseurl }}/publications/) page.
 
 * Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He, "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond," *arXiv*, 2025. (First author)
 * Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, and Junxian He, "On the Perception Bottleneck of VLMs for Chart Understanding," *arXiv*, 2025. (First author)
